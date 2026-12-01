@@ -19,7 +19,7 @@ Project Objectives
 
 Application
 
-[Open NEXT RIGHT STEP – Insert your public application link here]
+https://next-step-guide.ai.studio/
 
 Project Documentation
 
