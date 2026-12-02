@@ -1,0 +1,6 @@
+{
+  "name": "Next Step Guide",
+  "description": "A simple, privacy-first web app (PWA) that turns a health worry into one clear next action—without collecting personal data or giving AI medical advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
